@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    540bb713-1903-452f-8f76-8d5c396aa16b: 8b80fe66-1f75-4536-96ec-6fd324895a31/6be386072056ca5202a00ed9f7d802f9/Data/play.png
+  Assets:
+    - !<FileTexture/540bb713-1903-452f-8f76-8d5c396aa16b>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 6be386072056ca5202a00ed9f7d802f9
+  FileHash: 85729ba1c1afa029d149153f975a54a2
+  NativePackageItems:
+    []

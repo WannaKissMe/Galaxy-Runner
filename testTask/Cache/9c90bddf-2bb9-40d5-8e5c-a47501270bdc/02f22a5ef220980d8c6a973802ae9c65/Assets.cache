@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    8f7751d8-62f6-41a3-8652-164067143577: 9c90bddf-2bb9-40d5-8e5c-a47501270bdc/02f22a5ef220980d8c6a973802ae9c65/Data/Base.png
+  Assets:
+    - !<FileTexture/8f7751d8-62f6-41a3-8652-164067143577>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 02f22a5ef220980d8c6a973802ae9c65
+  FileHash: 91af931126b65ddbcabd514bf4b8d7b4
+  NativePackageItems:
+    []

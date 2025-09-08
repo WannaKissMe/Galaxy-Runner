@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    c7b01cfc-43c9-4db4-b0fa-acb4a7c0459f: 398cb282-b546-d777-defe-e6b1b8ce4002/7c74a4ed99e4a9598b567ce3678035a0/Data/Round_Brilliant.mesh
+  Assets:
+    - !<FileMesh/c7b01cfc-43c9-4db4-b0fa-acb4a7c0459f>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 174
+        Vertices: 522
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 13.366380, y: 8.118301, z: 13.366379}
+  SourceHash: 7c74a4ed99e4a9598b567ce3678035a0
+  FileHash: a8fdd63c060700f047ddd68462d77ecd
+  NativePackageItems:
+    []

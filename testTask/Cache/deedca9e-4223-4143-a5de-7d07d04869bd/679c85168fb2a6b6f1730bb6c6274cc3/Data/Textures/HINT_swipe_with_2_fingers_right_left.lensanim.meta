@@ -1,0 +1,28 @@
+- !<AssetImportMetadata/7bdea267-3e6e-443f-99f8-383be8790071>
+  ImportedAssetIds:
+    AnimatedTexture: !<reference> 8984c2f5-7968-4495-892c-3ecaf3f9b3b8
+    scroll_with_2_fingers_right_left.png: !<reference> 1fd9e7ce-ee6a-48b3-9019-1edf6c15099a
+  ImporterName: LensAnimationImporter
+  PrimaryAsset: !<reference> 8984c2f5-7968-4495-892c-3ecaf3f9b3b8
+  PackageType: LegacyPackage
+  ExtraData: {}
+  AssetDataMap:
+    AnimatedTexture: !<own> 732cefee-8ef4-4546-9e97-845c51c793d7
+  DependentFiles:
+    - scroll_with_2_fingers_right_left.png
+  ImporterSettings: !<AssetImporterSettings> {}
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+  LegacyPackagePolicy: CannotBeUnpackedTransparent
+- !<AnimatedTextureData/732cefee-8ef4-4546-9e97-845c51c793d7>
+  AutoPlay: true
+  Reversed: false
+  PingPong: false
+  CurrentSequence: LPD_427_v01
+  KeyFramesData:
+    LPD_427_v01:
+      - time: 0.000000
+        value: 0
+      - time: 1.866667
+        value: 28

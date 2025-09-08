@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    dd1d43e2-fae1-488b-85f1-b2855329b518: dc2ea97c-2c0b-44a8-b561-6395af302528/54de86b34c57693c81aeb93930a6407e/Data/L_eye_GEO.mesh
+  Assets:
+    - !<FileMesh/dd1d43e2-fae1-488b-85f1-b2855329b518>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 560
+        Vertices: 336
+        Blendshapes:
+          []
+        Joints: 1
+        AabbSize: {x: 0.079480, y: 0.079559, z: 0.079578}
+  SourceHash: 54de86b34c57693c81aeb93930a6407e
+  FileHash: 87fd2ff9296dc13a875f33d9243b12aa
+  NativePackageItems:
+    []

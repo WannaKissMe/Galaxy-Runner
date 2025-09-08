@@ -1,0 +1,30 @@
+- !<AssetCache>
+  AssetFiles:
+    8984c2f5-7968-4495-892c-3ecaf3f9b3b8: f61d13dc-6953-934a-8d82-adc8296caf3e/30871cb350dfa2cece417517b0b23b25/Data/HINT_swipe_with_2_fingers_right_left.lensanim
+    1fd9e7ce-ee6a-48b3-9019-1edf6c15099a: f61d13dc-6953-934a-8d82-adc8296caf3e/30871cb350dfa2cece417517b0b23b25/Data/scroll_with_2_fingers_right_left.png
+  Assets:
+    - !<AnimatedTexture/8984c2f5-7968-4495-892c-3ecaf3f9b3b8>
+      PackagePath: ""
+      keyFrames:
+        LPD_427_v01:
+          - time: 0.000000
+            value: 0
+          - time: 1.866667
+            value: 28
+      ReverseSupported: true
+      FrameSize: {x: 308, y: 140}
+      AnimationSequences:
+        LPD_427_v01: 28
+      AutoPlay: true
+      Reversed: false
+      PingPong: false
+      CurrentSequence: LPD_427_v01
+    - !<FileTexture/1fd9e7ce-ee6a-48b3-9019-1edf6c15099a>
+      PackagePath: scroll_with_2_fingers_right_left.png
+      FileInfo: !<FileTextureInfo>
+        Width: 1928
+        Height: 232
+  SourceHash: 30871cb350dfa2cece417517b0b23b25
+  FileHash: e7b07778e7b40b95f2220ada5542046a
+  NativePackageItems:
+    []

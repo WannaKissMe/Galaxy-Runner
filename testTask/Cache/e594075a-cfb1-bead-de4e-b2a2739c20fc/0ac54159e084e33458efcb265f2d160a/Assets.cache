@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    c1e9448d-95c7-4c49-b365-09c700bdaea4: e594075a-cfb1-bead-de4e-b2a2739c20fc/0ac54159e084e33458efcb265f2d160a/Data/Emerald.mesh
+  Assets:
+    - !<FileMesh/c1e9448d-95c7-4c49-b365-09c700bdaea4>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 128
+        Vertices: 384
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 10.560526, y: 6.042629, z: 15.940490}
+  SourceHash: 0ac54159e084e33458efcb265f2d160a
+  FileHash: 11d173d80f2918172e8ed0cbcf3cdc60
+  NativePackageItems:
+    []

@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    50a8041a-1346-448a-9833-1ded8b21aa67: a516ef12-7b33-c7f7-8fac-928857ae7db8/005c99eefbb7938ce9ae13ca989003ab/Data/Baguette.mesh
+  Assets:
+    - !<FileMesh/50a8041a-1346-448a-9833-1ded8b21aa67>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 56
+        Vertices: 168
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 9.441722, y: 6.816501, z: 15.057402}
+  SourceHash: 005c99eefbb7938ce9ae13ca989003ab
+  FileHash: f81391d5a4fbe961e49fdc34ff780611
+  NativePackageItems:
+    []

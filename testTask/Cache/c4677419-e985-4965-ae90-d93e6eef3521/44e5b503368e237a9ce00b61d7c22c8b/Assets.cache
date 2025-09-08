@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    5c7e14a2-4733-486a-b6ab-0ee46e77611a: c4677419-e985-4965-ae90-d93e6eef3521/44e5b503368e237a9ce00b61d7c22c8b/Data/C_headMouth_GEO_2.mesh
+  Assets:
+    - !<FileMesh/5c7e14a2-4733-486a-b6ab-0ee46e77611a>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 1679
+        Vertices: 1109
+        Blendshapes:
+          []
+        Joints: 91
+        AabbSize: {x: 0.102374, y: 0.071059, z: 0.136525}
+  SourceHash: 44e5b503368e237a9ce00b61d7c22c8b
+  FileHash: 643e6a6561e5798062b824d93a7dddfe
+  NativePackageItems:
+    []

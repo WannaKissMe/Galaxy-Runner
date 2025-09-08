@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    f2d06c37-1bc1-4046-b6c5-d02efb4db538: 54207c5d-cc4e-4a42-9483-cae8bbc48763/32cb7b306cee611ceb6a4b73cb7f654c/Data/Cone.mesh
+  Assets:
+    - !<FileMesh/f2d06c37-1bc1-4046-b6c5-d02efb4db538>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 144
+        Vertices: 149
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 1.000000, y: 1.000000, z: 1.000000}
+  SourceHash: 32cb7b306cee611ceb6a4b73cb7f654c
+  FileHash: 344c79feb60f3244cebee302e52fb558
+  NativePackageItems:
+    []

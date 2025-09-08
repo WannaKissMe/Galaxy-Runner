@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    73df091f-162a-4837-a2fa-66e80f73e47d: b8ea118f-8c5e-b9e5-d489-4270f428a557/d8067027e244b452f741b823bf895046/Data/Radiant.mesh
+  Assets:
+    - !<FileMesh/73df091f-162a-4837-a2fa-66e80f73e47d>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 130
+        Vertices: 390
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 13.088024, y: 10.205443, z: 12.957624}
+  SourceHash: d8067027e244b452f741b823bf895046
+  FileHash: aa8321dfbba3ba51576e57e6433bad8f
+  NativePackageItems:
+    []

@@ -1,0 +1,666 @@
+{
+
+"images": [
+    "scroll_with_2_fingers_right_left.png"
+],
+
+"frames": [
+{
+    "name": "LPD_427_v01_5.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 3,
+        "y": 3,
+        "width": 108,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 50,
+        "top": 13,
+        "right": 158,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_6.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 115,
+        "y": 3,
+        "width": 114,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 44,
+        "top": 13,
+        "right": 158,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_7.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 233,
+        "y": 3,
+        "width": 124,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 46,
+        "top": 13,
+        "right": 170,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_8.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 361,
+        "y": 3,
+        "width": 133,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 49,
+        "top": 13,
+        "right": 182,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_9.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 498,
+        "y": 3,
+        "width": 144,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 51,
+        "top": 13,
+        "right": 195,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_10.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 646,
+        "y": 3,
+        "width": 153,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 54,
+        "top": 13,
+        "right": 207,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_11.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 803,
+        "y": 3,
+        "width": 163,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 56,
+        "top": 13,
+        "right": 219,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_12.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 970,
+        "y": 3,
+        "width": 171,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 59,
+        "top": 13,
+        "right": 230,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_13.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1145,
+        "y": 3,
+        "width": 178,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 62,
+        "top": 13,
+        "right": 240,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_14.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1327,
+        "y": 3,
+        "width": 174,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 74,
+        "top": 13,
+        "right": 248,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_15.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1505,
+        "y": 3,
+        "width": 170,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 86,
+        "top": 13,
+        "right": 256,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_16.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1679,
+        "y": 3,
+        "width": 162,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 98,
+        "top": 13,
+        "right": 260,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_17.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 3,
+        "y": 118,
+        "width": 153,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 109,
+        "top": 13,
+        "right": 262,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_18.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 160,
+        "y": 118,
+        "width": 143,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 119,
+        "top": 13,
+        "right": 262,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_19.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 307,
+        "y": 118,
+        "width": 133,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 130,
+        "top": 13,
+        "right": 263,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_20.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 444,
+        "y": 118,
+        "width": 123,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 141,
+        "top": 13,
+        "right": 264,
+        "bottom": 124
+    }
+},{
+    "name": "LPD_427_v01_21.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 571,
+        "y": 118,
+        "width": 113,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 152,
+        "top": 13,
+        "right": 265,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_22.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 688,
+        "y": 118,
+        "width": 108,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 158,
+        "top": 12,
+        "right": 266,
+        "bottom": 122
+    }
+},{
+    "name": "LPD_427_v01_23.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 800,
+        "y": 118,
+        "width": 108,
+        "height": 111
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 159,
+        "top": 11,
+        "right": 267,
+        "bottom": 122
+    }
+},{
+    "name": "LPD_427_v01_24.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 912,
+        "y": 118,
+        "width": 108,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 152,
+        "top": 12,
+        "right": 260,
+        "bottom": 122
+    }
+},{
+    "name": "LPD_427_v01_25.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1024,
+        "y": 118,
+        "width": 108,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 140,
+        "top": 12,
+        "right": 248,
+        "bottom": 122
+    }
+},{
+    "name": "LPD_427_v01_26.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1136,
+        "y": 118,
+        "width": 109,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 124,
+        "top": 13,
+        "right": 233,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_27.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1249,
+        "y": 118,
+        "width": 111,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 107,
+        "top": 13,
+        "right": 218,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_28.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1364,
+        "y": 118,
+        "width": 111,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 90,
+        "top": 13,
+        "right": 201,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_29.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1479,
+        "y": 118,
+        "width": 109,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 73,
+        "top": 13,
+        "right": 182,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_30.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1592,
+        "y": 118,
+        "width": 108,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 59,
+        "top": 13,
+        "right": 167,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_31.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1704,
+        "y": 118,
+        "width": 109,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 52,
+        "top": 13,
+        "right": 161,
+        "bottom": 123
+    }
+},{
+    "name": "LPD_427_v01_32.png",
+    "texture": 0,
+    "samplingRect": {
+        "objectName": "",
+        "x": 1817,
+        "y": 118,
+        "width": 108,
+        "height": 110
+    },
+    "rotated": false,
+    "trimmed": true,
+    "sourceSize": {
+        "objectName": "",
+        "width": 308,
+        "height": 140
+    },
+    "clipping": {
+        "left": 52,
+        "top": 13,
+        "right": 160,
+        "bottom": 123
+    }
+}
+],
+
+"animations": {
+    "LPD_427_v01": { "frames": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27] }
+},
+
+"meta": {
+        "app": "http://www.codeandweb.com/texturepacker",
+        "description": "Json file for Lens Studio Framework",
+        "version": "1.0",
+        "smartupdate": "$TexturePacker:SmartUpdate:34eb07e11a305d88fdc5094bda99a8b4:b9e1f3fb4e7a21297676654b8c632c81:db5563a58a486953e4f99bf8d6dec0a4$"
+        "Created with TexturePacker (https://www.codeandweb.com/texturepacker) for Lens Studio"
+    }
+}

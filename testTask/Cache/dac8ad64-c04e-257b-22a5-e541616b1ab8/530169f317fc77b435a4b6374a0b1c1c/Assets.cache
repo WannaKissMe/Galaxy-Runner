@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    c9ac1e9a-fec6-4530-bed6-bf13f4d399ad: dac8ad64-c04e-257b-22a5-e541616b1ab8/530169f317fc77b435a4b6374a0b1c1c/Data/Trilliant.mesh
+  Assets:
+    - !<FileMesh/c9ac1e9a-fec6-4530-bed6-bf13f4d399ad>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 76
+        Vertices: 188
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 14.732027, y: 7.064372, z: 14.305226}
+  SourceHash: 530169f317fc77b435a4b6374a0b1c1c
+  FileHash: 50dffb68d59d65a1d7605d328d493d7d
+  NativePackageItems:
+    []

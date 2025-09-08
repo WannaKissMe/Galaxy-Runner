@@ -1,0 +1,72 @@
+- !<AssetCache>
+  AssetFiles:
+    {}
+  Assets:
+    []
+  SourceHash: 6c2199370c278aa800add87a36c7a9a0
+  FileHash: 3ab98185a0337bd304ebf3b1651e66bf
+  NativePackageItems:
+    - !<own> 8a252c0b-93b6-7830-e873-355979b28705
+    - !<own> 91f5d4a5-8378-435f-dff2-0d00318c3bb6
+- !<ScriptAssetData/65c7abd6-ec6d-45ab-bb76-71027fd8db5b>
+  SvgIcon: |
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M24.2051 3.74805C24.3965 3.8102 24.5695 3.91259 24.7168 4.04785L29 8.13281C28.9874 8.15422 27.99 9.84918 27.2764 10.6377C27.1771 10.7468 27.0688 10.8721 26.9531 11.0049C26.8767 11.0016 26.7999 11 26.7227 11H18.2773C15.4536 11.0002 13.148 13.2064 13.0068 15.9805L13 16.25V23.5996C13 24.8589 13.4464 26.0144 14.1895 26.9189C10.5619 26.5298 6.92285 24.8262 6.92285 24.8262C6.92285 24.8262 7.43604 19.4025 7.46191 18.3047C7.48761 17.2113 7.46208 10.681 7.46191 10.6377L4.91113 12.9922C4.89646 12.9785 3.62122 11.7875 2.87793 10.7949C2.13172 9.79845 1.00418 8.13507 1 8.12891C1 8.12891 2.44008 6.62613 3.11035 6.04102C3.67359 5.54754 5.02055 4.38158 5.43359 4.02637C5.51461 3.95689 5.60737 3.90155 5.70312 3.86133C6.22265 3.65644 7.94236 2.98721 8.61621 2.77148C9.4156 2.51182 11.6289 2 11.6289 2C11.6294 2.00944 11.7749 4.71777 15 4.71777C18.2294 4.71777 18.5076 2.0023 18.5078 2L24.2051 3.74805Z" fill="#A26ED3"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M26.7857 13C28.5609 13 30 14.4271 30 16.1875V23.625C30 25.3854 28.5609 26.8125 26.7857 26.8125H24.9997C24.768 26.8126 24.5426 26.8873 24.3572 27.0252L20.3571 30V27.875C20.3571 27.2882 19.8774 26.8125 19.2857 26.8125H18.2143C16.4391 26.8125 15 25.3854 15 23.625V16.1875C15 14.4271 16.4391 13 18.2143 13H26.7857ZM18.23 20.4375C18.2193 20.5502 18.2143 20.6647 18.2143 20.7799C18.2145 22.9381 20.1332 24.6875 22.5 24.6875C24.8668 24.6875 26.7855 22.9381 26.7857 20.7799C26.7857 20.6664 26.7804 20.5537 26.77 20.4427C24.1935 20.4464 22.8118 20.4433 21.4003 20.4406C20.4728 20.4389 19.5316 20.4375 18.23 20.4375ZM25.1786 15.125C24.291 15.125 23.5714 15.8386 23.5714 16.7188C23.5714 17.5989 24.291 18.3125 25.1786 18.3125C26.0662 18.3125 26.7857 17.599 26.7857 16.7188C26.7857 15.8385 26.0662 15.125 25.1786 15.125ZM19.8214 16.1875C18.9338 16.1875 18.2143 16.936 18.2143 17.8591C18.2144 18.4463 18.506 18.3478 18.9467 18.1984C19.1984 18.113 19.4988 18.0106 19.8214 18.0106C20.1441 18.0106 20.4444 18.113 20.6961 18.1984C21.1369 18.3478 21.4285 18.4463 21.4286 17.8591C21.4286 16.936 20.709 16.1875 19.8214 16.1875Z" fill="#DEE6ED"/>
+    </svg>
+
+  SetupScript:
+    code: ""
+  Description: "Outfit Override for Bitmoji 3D  Usage: put at the same Scene Object together with Bitmoji 3D Component"
+  VersionMajor: 1
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 1404c207-7e1d-455c-b972-414e30ae61e9
+  ExportUid: 5d8f2220-9a90-4178-9fcd-3c6eac071862
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    outfitOverrideList: false
+    outfitOverrideParameters: true
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - outfitOverrideParameters: ""
+      outfitOverrideList:
+        []
+  ScriptTypes:
+    -
+      {}
+- !<AssetImportMetadata/8a252c0b-93b6-7830-e873-355979b28705>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 26b13cc3-2db5-475a-885a-36f789ff9208
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 26b13cc3-2db5-475a-885a-36f789ff9208
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 65c7abd6-ec6d-45ab-bb76-71027fd8db5b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/91f5d4a5-8378-435f-dff2-0d00318c3bb6>
+  ImportedAssetIds:
+    NativePackageDescriptor: !<reference> ba41f7c0-24b2-469a-b230-6b6d182688c9
+  ImporterName: NativePackageDescriptorImporter
+  PrimaryAsset: !<reference> ba41f7c0-24b2-469a-b230-6b6d182688c9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    24805220-d286-47cd-bab7-3e1c221ca8ac: 799968fd-cf44-45c9-8703-f7024c428dcd/0728c0e29b24b129f07ac0ddeca7527c/Data/bg.png
+  Assets:
+    - !<FileTexture/24805220-d286-47cd-bab7-3e1c221ca8ac>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1536
+        Height: 1024
+  SourceHash: 0728c0e29b24b129f07ac0ddeca7527c
+  FileHash: 0b4510846e3e151e2f3cf5edd03337b0
+  NativePackageItems:
+    []

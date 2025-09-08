@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    175cef6a-adb6-4076-a681-77b46949711c: 417935ac-451b-3bc5-d11e-2c8e23d4ed9c/0d7818911ef66095761e987a40e1e30f/Data/Princess.mesh
+  Assets:
+    - !<FileMesh/175cef6a-adb6-4076-a681-77b46949711c>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 62
+        Vertices: 152
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 13.290450, y: 9.099791, z: 13.455877}
+  SourceHash: 0d7818911ef66095761e987a40e1e30f
+  FileHash: 42ca99ea53eeff61146e2283f2af425d
+  NativePackageItems:
+    []

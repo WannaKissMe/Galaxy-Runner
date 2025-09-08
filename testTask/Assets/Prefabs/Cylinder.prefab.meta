@@ -1,0 +1,63 @@
+- !<AssetImportMetadata/b07501ef-9f98-4279-ba9d-22ea1263eb26>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> adfde428-e158-4618-a11f-4a008a700582
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> adfde428-e158-4618-a11f-4a008a700582
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> abaf78fe-aa8a-409f-96fe-09f244da1ede
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<RenderMeshVisual/7c847cec-f173-4bb0-847c-ba72c3e1b5bc>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3843ecb4-c051-4581-b901-8778ea458ee9
+  Mesh: !<reference> 7b2c07e9-6aee-4b26-8127-e28712456e99
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/abaf78fe-aa8a-409f-96fe-09f244da1ede>
+  SourceRemaps:
+    - a247e71d-4b91-468c-b585-0a690680f026: 7c847cec-f173-4bb0-847c-ba72c3e1b5bc
+    - adfde428-e158-4618-a11f-4a008a700582: c4e8a995-4cad-4a7a-aa6b-cd7d9ebdb6a5
+    - e2d2dd7e-c4ad-4864-bcdb-d8a2983d4f9a: bd300523-3e3a-42c7-8b4d-0a42b9e07908
+  SourceState: !<own> c4e8a995-4cad-4a7a-aa6b-cd7d9ebdb6a5
+- !<SceneObject/bd300523-3e3a-42c7-8b4d-0a42b9e07908>
+  PrefabRemaps:
+    []
+  Name: Cylinder
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7c847cec-f173-4bb0-847c-ba72c3e1b5bc
+- !<ObjectPrefab/c4e8a995-4cad-4a7a-aa6b-cd7d9ebdb6a5>
+  PackagePath: ""
+  objects:
+    - !<own> bd300523-3e3a-42c7-8b4d-0a42b9e07908
+  LazyLoading: false
+  RetainAssets: true

@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/86124bcf-73e7-487c-89ad-b404046e88c6>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> eb550a6a-c186-4462-949a-97a0c5803ca4
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> eb550a6a-c186-4462-949a-97a0c5803ca4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 250b12a6-a0bf-4093-a64f-4cc23ed82d2e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/250b12a6-a0bf-4093-a64f-4cc23ed82d2e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 58cabea8-32c9-44e9-9e58-dcbe4deb6fd3
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    character: false
+    characterController: false
+    characterIdle: false
+    characterRun: false
+    hintSwipeDown: false
+    hintSwipeleft: false
+    objectGenerator: false
+    playButton: false
+    restartButton: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - objectGenerator: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      hintSwipeDown: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      hintSwipeleft: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      characterController: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      character: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      restartButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      playButton: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      characterIdle: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      characterRun: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

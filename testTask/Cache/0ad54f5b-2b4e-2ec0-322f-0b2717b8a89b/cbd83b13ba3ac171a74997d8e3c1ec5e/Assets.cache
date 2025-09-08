@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    a68df6b7-97e1-4766-95ea-2bf7ecdbb64d: 0ad54f5b-2b4e-2ec0-322f-0b2717b8a89b/cbd83b13ba3ac171a74997d8e3c1ec5e/Data/Oval.mesh
+  Assets:
+    - !<FileMesh/a68df6b7-97e1-4766-95ea-2bf7ecdbb64d>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 110
+        Vertices: 324
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 11.174321, y: 5.533950, z: 18.495485}
+  SourceHash: cbd83b13ba3ac171a74997d8e3c1ec5e
+  FileHash: f52cddeefa4ae05df12068b9c5b3d679
+  NativePackageItems:
+    []

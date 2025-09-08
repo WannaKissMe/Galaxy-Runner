@@ -1,0 +1,60 @@
+- !<ObjectPrefab/86bf3d40-da40-4187-9091-bff59aaad134>
+  PackagePath: ""
+  objects:
+    - !<own> 402aaf72-7909-4081-bf15-aaa6f0f57875
+  LazyLoading: false
+  RetainAssets: true
+- !<SceneObject/402aaf72-7909-4081-bf15-aaa6f0f57875>
+  PrefabRemaps:
+    []
+  Name: Baguette
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 6521881e-d25d-4e63-b485-c181ef753a1c
+- !<RenderMeshVisual/6521881e-d25d-4e63-b485-c181ef753a1c>
+  PrefabRemaps:
+    []
+  Name: component_1
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 616d39ce-8e3e-4be8-b82f-2961254336d1
+  Mesh: !<reference> 50a8041a-1346-448a-9833-1ded8b21aa67
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+  RayTracing: !<RayTracingVisualSettings>
+    Reflections:
+      caster: false
+      receiver: false
+      receiverLayers: 1
+      planar:
+        enabled: true
+        roughHarden: 0.500000
+        roughCurve: 2.000000
+    GlobalIllumination:
+      caster: false
+      receiver: false
+      receiverLayers: 1
+    Shadows:
+      caster: false
+      receiver: false
+      receiverLayers: 1
+    Material: !<reference> 00000000-0000-0000-0000-000000000000
+    HideFromCamera: false

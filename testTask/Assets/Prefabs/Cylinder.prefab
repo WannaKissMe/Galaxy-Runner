@@ -1,0 +1,41 @@
+- !<ObjectPrefab/adfde428-e158-4618-a11f-4a008a700582>
+  PackagePath: ""
+  objects:
+    - !<own> e2d2dd7e-c4ad-4864-bcdb-d8a2983d4f9a
+  LazyLoading: false
+  RetainAssets: true
+- !<RenderMeshVisual/a247e71d-4b91-468c-b585-0a690680f026>
+  PrefabRemaps:
+    []
+  Name: Render Mesh Visual
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 3843ecb4-c051-4581-b901-8778ea458ee9
+  Mesh: !<reference> 7b2c07e9-6aee-4b26-8127-e28712456e99
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/e2d2dd7e-c4ad-4864-bcdb-d8a2983d4f9a>
+  PrefabRemaps:
+    []
+  Name: Cylinder
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> a247e71d-4b91-468c-b585-0a690680f026

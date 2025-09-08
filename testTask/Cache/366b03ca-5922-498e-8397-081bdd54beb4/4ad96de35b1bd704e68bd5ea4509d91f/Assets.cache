@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    24d555e5-870b-47c3-8096-b47f72dae040: 366b03ca-5922-498e-8397-081bdd54beb4/4ad96de35b1bd704e68bd5ea4509d91f/Data/Logo.png
+  Assets:
+    - !<FileTexture/24d555e5-870b-47c3-8096-b47f72dae040>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 4ad96de35b1bd704e68bd5ea4509d91f
+  FileHash: 6cc5d42530a1ef041e1780bc42a98114
+  NativePackageItems:
+    []

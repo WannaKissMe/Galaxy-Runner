@@ -1,0 +1,32 @@
+- !<AssetCache>
+  AssetFiles:
+    a71b9002-11e0-48f8-9e5b-6f7e10f77ac0: ee45d812-bf3a-4bca-8aba-95db78602949/19c69f16553cb5b40b13c91b20f216f5/Data/C_brow_GEO.mesh
+  Assets:
+    - !<FileMesh/a71b9002-11e0-48f8-9e5b-6f7e10f77ac0>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 504
+        Vertices: 1452
+        Blendshapes:
+          - face_shapes.ai_browDown_L
+          - face_shapes.ai_browDown_R
+          - face_shapes.ai_browInnerDn_L
+          - face_shapes.ai_browInnerDn_R
+          - face_shapes.ai_browInnerIn_L
+          - face_shapes.ai_browInnerIn_R
+          - face_shapes.ai_browInnerUp_L
+          - face_shapes.ai_browInnerUp_R
+          - face_shapes.ai_browMidDown_L
+          - face_shapes.ai_browMidDown_R
+          - face_shapes.ai_browMidUp_L
+          - face_shapes.ai_browMidUp_R
+          - face_shapes.ai_browOuterUp_L
+          - face_shapes.ai_browOuterUp_R
+          - face_shapes.ai_browUp_L
+          - face_shapes.ai_browUp_R
+        Joints: 1
+        AabbSize: {x: 0.182267, y: 0.020493, z: 0.036800}
+  SourceHash: 19c69f16553cb5b40b13c91b20f216f5
+  FileHash: 4cbe4052c7b816f926c35db7dc48162c
+  NativePackageItems:
+    []

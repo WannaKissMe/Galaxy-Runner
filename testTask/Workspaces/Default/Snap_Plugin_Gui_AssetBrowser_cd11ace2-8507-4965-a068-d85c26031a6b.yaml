@@ -1,0 +1,89 @@
+CollapsedEntities:
+  type: stringset
+  value:
+    size: 83
+    values:
+      - Box.mesh
+      - Cone.mesh
+      - Cylinder.mesh
+      - Echopark.hdr
+      - Materials/BG.mat
+      - Materials/ImageMaterial 2.mat
+      - Materials/ImageMaterial 3.mat
+      - Materials/ImageMaterial 4.mat
+      - Materials/ImageMaterial 5.mat
+      - Materials/ImageMaterial 6.mat
+      - Materials/ImageMaterial 7.mat
+      - Materials/ImageMaterial 8.mat
+      - Materials/ImageMaterial 9.mat
+      - Materials/ImageMaterial.mat
+      - Materials/flat.ss_graph
+      - Materials/playButton.mat
+      - Materials/restartButton.mat
+      - Materials/simple_pbr.ss_graph
+      - Materials/title.mat
+      - Prefabs/Baguette.prefab
+      - Prefabs/Cone.prefab
+      - Prefabs/Cylinder.prefab
+      - Prefabs/Pear.prefab
+      - Prefabs/Round_Brilliant.prefab
+      - Prefabs/Torus.prefab
+      - Scripts/GenerateObstacles.js
+      - Scripts/Main.js
+      - Scripts/characterController.js
+      - Scripts/playButton.js
+      - Scripts/restart.js
+      - Studio templates
+      - Studio templates/Bitmoji 3D.lsc
+      - Studio templates/Bitmoji Animation 2.lspkg
+      - Studio templates/Bitmoji Animation 2.lspkg/BaseLayer.animationAsset
+      - Studio templates/Bitmoji Animation 2.lspkg/BaseLayer_heavy.animationAsset
+      - Studio templates/Bitmoji Animation 3.lspkg
+      - Studio templates/Bitmoji Animation 3.lspkg/BaseLayer.animationAsset
+      - Studio templates/Bitmoji Animation 3.lspkg/BitmojiAnimationController.js
+      - Studio templates/Gemstone Pack.lspkg
+      - Studio templates/Gemstone Pack.lspkg/Materials
+      - Studio templates/Gemstone Pack.lspkg/Materials/Uber PBR.mat
+      - Studio templates/Gemstone Pack.lspkg/Meshes
+      - Studio templates/Gemstone Pack.lspkg/Meshes/Baguette.mesh
+      - Studio templates/Gemstone Pack.lspkg/Meshes/Pear.mesh
+      - Studio templates/Gemstone Pack.lspkg/Meshes/Round_Brilliant.mesh
+      - Studio templates/Gemstone Pack.lspkg/Shaders
+      - Studio templates/Gemstone Pack.lspkg/Shaders/Uber PBR.ss_graph
+      - Studio templates/Gemstone Pack.lspkg/Textures
+      - Studio templates/Gemstone Pack.lspkg/Textures/MaterialParams.png
+      - Studio templates/Hint - Swipe Down.lspkg
+      - Studio templates/Hint - Swipe Down.lspkg/Materials
+      - Studio templates/Hint - Swipe Down.lspkg/Materials/SpriteGraphPreset.mat
+      - Studio templates/Hint - Swipe Down.lspkg/Scripts
+      - Studio templates/Hint - Swipe Down.lspkg/Scripts/CustomHint.js
+      - Studio templates/Hint - Swipe Down.lspkg/Shaders
+      - Studio templates/Hint - Swipe Down.lspkg/Shaders/SpriteGraphPreset1.ss_graph
+      - Studio templates/Hint - Swipe Down.lspkg/Textures
+      - Studio templates/Hint - Swipe Down.lspkg/Textures/Hint_Swipe_Down.lensanim
+      - Studio templates/Hint - Swipe Down.lspkg/Textures/Hint_Swipe_Down.lensanim/Hint_Swipe_Down
+      - Studio templates/Hint - Swipe Down.lspkg/Textures/Hint_Swipe_Down.lensanim/LPD_276_U_D.png
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Materials
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Materials/SpriteGraphPreset.mat
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Scripts
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Scripts/CustomHint.js
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Shaders
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Shaders/SpriteGraphPreset1.ss_graph
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Textures
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Textures/HINT_swipe_with_2_fingers_right_left.lensanim
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Textures/HINT_swipe_with_2_fingers_right_left.lensanim/HINT_swipe_with_2_fingers_right_left
+      - Studio templates/Hint - Swipe Left-Right with 2 fingers.lspkg/Textures/HINT_swipe_with_2_fingers_right_left.lensanim/scroll_with_2_fingers_right_left.png
+      - Studio templates/Neon Waves.lspkg/Materials/Neon Waves.mat
+      - Studio templates/Neon Waves.lspkg/Meshes
+      - Studio templates/Neon Waves.lspkg/Meshes/Plane.mesh
+      - Studio templates/Neon Waves.lspkg/Shaders
+      - Studio templates/Neon Waves.lspkg/Shaders/Neon Waves.ss_graph
+      - Studio templates/Outfit Override.lsc
+      - Textures/Base.png
+      - Textures/Logo.png
+      - Textures/bg.png
+      - Textures/play.png
+      - Textures/restart.png
+      - Torus.mesh
+  options: 4

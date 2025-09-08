@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    eb122b95-4e55-42d2-bcbb-39146290157a: e6188c40-8ef5-8f52-d41c-0aead0588a08/fd56cb3413187bfa3756e1789202adc9/Data/Briolette.mesh
+  Assets:
+    - !<FileMesh/eb122b95-4e55-42d2-bcbb-39146290157a>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 152
+        Vertices: 432
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 6.877831, y: 14.553084, z: 6.877837}
+  SourceHash: fd56cb3413187bfa3756e1789202adc9
+  FileHash: 8691e19b0f82a4c8e022b108bd698462
+  NativePackageItems:
+    []

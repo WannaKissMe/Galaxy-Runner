@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    7c513226-2e76-4b94-90b1-deae7c71bfe9: 7a069e05-f784-4cf8-b433-e3a33ff0ecfb/60710072177b1f4278cb78a19955b1fd/Data/white.jpg
+  Assets:
+    - !<FileTexture/7c513226-2e76-4b94-90b1-deae7c71bfe9>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 60710072177b1f4278cb78a19955b1fd
+  FileHash: d89fcb0430b0cb37ed5765be1b1c672a
+  NativePackageItems:
+    []

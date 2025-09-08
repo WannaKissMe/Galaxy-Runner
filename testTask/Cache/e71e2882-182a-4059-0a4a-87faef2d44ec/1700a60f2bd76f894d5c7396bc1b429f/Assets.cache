@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    164b8711-8f2e-4613-b2f3-fafa44baf8a9: e71e2882-182a-4059-0a4a-87faef2d44ec/1700a60f2bd76f894d5c7396bc1b429f/Data/Sphere.mesh
+  Assets:
+    - !<FileMesh/164b8711-8f2e-4613-b2f3-fafa44baf8a9>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 124
+        Vertices: 368
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 12.676441, y: 6.911716, z: 12.676441}
+  SourceHash: 1700a60f2bd76f894d5c7396bc1b429f
+  FileHash: 99a1efc156e3e7fcf5694c8c7eaa5765
+  NativePackageItems:
+    []

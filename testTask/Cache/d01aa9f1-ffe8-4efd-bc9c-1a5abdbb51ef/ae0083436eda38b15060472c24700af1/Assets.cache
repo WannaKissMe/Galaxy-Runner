@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    d729f65a-ead4-4200-8374-4baa82f8ea10: d01aa9f1-ffe8-4efd-bc9c-1a5abdbb51ef/ae0083436eda38b15060472c24700af1/Data/R_eye_GEO.mesh
+  Assets:
+    - !<FileMesh/d729f65a-ead4-4200-8374-4baa82f8ea10>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 560
+        Vertices: 336
+        Blendshapes:
+          []
+        Joints: 1
+        AabbSize: {x: 0.079485, y: 0.079539, z: 0.079340}
+  SourceHash: ae0083436eda38b15060472c24700af1
+  FileHash: b61aa4022739e086c9a4c2480986be9c
+  NativePackageItems:
+    []

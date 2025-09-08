@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    c31eb562-9c33-4949-b08b-79b9ce5bb026: 01cb9507-9c5c-26eb-d567-a0bfe4476ad7/8e439f4e420b91018af4642f57bab345/Data/MaterialParams.png
+  Assets:
+    - !<FileTexture/c31eb562-9c33-4949-b08b-79b9ce5bb026>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1
+        Height: 1
+  SourceHash: 8e439f4e420b91018af4642f57bab345
+  FileHash: 83afe3ef975dbcde15a74206e695a24a
+  NativePackageItems:
+    []

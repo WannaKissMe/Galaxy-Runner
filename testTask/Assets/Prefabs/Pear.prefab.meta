@@ -1,0 +1,82 @@
+- !<AssetImportMetadata/997b5ed0-1706-4e02-a7d2-524e16879dac>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> ed1c42e3-83db-4c83-9993-3eae11946eaa
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> ed1c42e3-83db-4c83-9993-3eae11946eaa
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 939c2115-2ab7-4c3c-9ba7-555abedc56de
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/7544c04e-008e-483f-beb2-8fa0fbf68892>
+  PrefabRemaps:
+    []
+  Name: Pear
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 875e097a-19de-40eb-a28b-84ea45066f5f
+- !<RenderMeshVisual/875e097a-19de-40eb-a28b-84ea45066f5f>
+  PrefabRemaps:
+    []
+  Name: component_5
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 616d39ce-8e3e-4be8-b82f-2961254336d1
+  Mesh: !<reference> e5c15939-0d3e-481d-9e56-5508db70e7e6
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+  RayTracing: !<RayTracingVisualSettings>
+    Reflections:
+      caster: false
+      receiver: false
+      receiverLayers: 1
+      planar:
+        enabled: true
+        roughHarden: 0.500000
+        roughCurve: 2.000000
+    GlobalIllumination:
+      caster: false
+      receiver: false
+      receiverLayers: 1
+    Shadows:
+      caster: false
+      receiver: false
+      receiverLayers: 1
+    Material: !<reference> 00000000-0000-0000-0000-000000000000
+    HideFromCamera: false
+- !<ObjectPrefab/8d9ee2bf-ac80-490a-aad0-c0e01954812e>
+  PackagePath: ""
+  objects:
+    - !<own> 7544c04e-008e-483f-beb2-8fa0fbf68892
+  LazyLoading: false
+  RetainAssets: true
+- !<ObjectPrefabAssetData/939c2115-2ab7-4c3c-9ba7-555abedc56de>
+  SourceRemaps:
+    - 0759d27a-e871-4f38-82f5-e2eb20f8d009: 7544c04e-008e-483f-beb2-8fa0fbf68892
+    - b2f86def-1c5e-4468-8867-ad91b199a65d: 875e097a-19de-40eb-a28b-84ea45066f5f
+    - ed1c42e3-83db-4c83-9993-3eae11946eaa: 8d9ee2bf-ac80-490a-aad0-c0e01954812e
+  SourceState: !<own> 8d9ee2bf-ac80-490a-aad0-c0e01954812e

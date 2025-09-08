@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    c7e6f933-6756-4b4a-a261-25ec2e75db61: 170e8647-1fe4-4794-b9c8-ec95d8d7c1b1/5fd2ca3c7c9ecdca4167da1b2fa8ec71/Data/restart.png
+  Assets:
+    - !<FileTexture/c7e6f933-6756-4b4a-a261-25ec2e75db61>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 5fd2ca3c7c9ecdca4167da1b2fa8ec71
+  FileHash: 4b4c553db509d6db17ccd0d7a5561663
+  NativePackageItems:
+    []

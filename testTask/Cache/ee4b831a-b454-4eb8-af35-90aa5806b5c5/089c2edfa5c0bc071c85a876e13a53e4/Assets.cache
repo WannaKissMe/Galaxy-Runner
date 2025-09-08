@@ -1,0 +1,50 @@
+- !<AssetCache>
+  AssetFiles:
+    0bd5ff51-7a78-4fd8-9d31-77e4acf7ab42: ee4b831a-b454-4eb8-af35-90aa5806b5c5/089c2edfa5c0bc071c85a876e13a53e4/Data/universal_head_eyelash_GEO.mesh
+  Assets:
+    - !<FileMesh/0bd5ff51-7a78-4fd8-9d31-77e4acf7ab42>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 216
+        Vertices: 190
+        Blendshapes:
+          - face_shapes.ai_eyeInUpperClose_L
+          - face_shapes.ai_eyeInUpperClose_R
+          - face_shapes.ai_eyeIrisDown_L
+          - face_shapes.ai_eyeIrisDown_R
+          - face_shapes.ai_eyeIrisIn_L
+          - face_shapes.ai_eyeIrisIn_R
+          - face_shapes.ai_eyeIrisOut_L
+          - face_shapes.ai_eyeIrisOut_R
+          - face_shapes.ai_eyeIrisUp_L
+          - face_shapes.ai_eyeIrisUp_R
+          - face_shapes.ai_eyeLowerClose_25_L
+          - face_shapes.ai_eyeLowerClose_25_R
+          - face_shapes.ai_eyeLowerClose_50_L
+          - face_shapes.ai_eyeLowerClose_50_R
+          - face_shapes.ai_eyeLowerClose_75_L
+          - face_shapes.ai_eyeLowerClose_75_R
+          - face_shapes.ai_eyeLowerClose_L
+          - face_shapes.ai_eyeLowerClose_R
+          - face_shapes.ai_eyeLowerSmile_L
+          - face_shapes.ai_eyeLowerSmile_R
+          - face_shapes.ai_eyeLowerWide_L
+          - face_shapes.ai_eyeLowerWide_R
+          - face_shapes.ai_eyeOutUpperClose_L
+          - face_shapes.ai_eyeOutUpperClose_R
+          - face_shapes.ai_eyeUpperClose_25_L
+          - face_shapes.ai_eyeUpperClose_25_R
+          - face_shapes.ai_eyeUpperClose_50_L
+          - face_shapes.ai_eyeUpperClose_50_R
+          - face_shapes.ai_eyeUpperClose_75_L
+          - face_shapes.ai_eyeUpperClose_75_R
+          - face_shapes.ai_eyeUpperClose_L
+          - face_shapes.ai_eyeUpperClose_R
+          - face_shapes.ai_eyeUpperWide_L
+          - face_shapes.ai_eyeUpperWide_R
+        Joints: 1
+        AabbSize: {x: 0.183227, y: 0.033569, z: 0.024964}
+  SourceHash: 089c2edfa5c0bc071c85a876e13a53e4
+  FileHash: fa65d7a2419b1ca931ea2161961feffc
+  NativePackageItems:
+    []

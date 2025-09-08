@@ -1,0 +1,30 @@
+- !<AssetImportMetadata/99dee099-e345-cbd7-f30e-e7cb8a872a24>
+  ImportedAssetIds:
+    AnimatedTexture: !<reference> b46f5371-4f1d-4fa1-aca1-10503f10f695
+    LPD_276_U_D.png: !<reference> 2a9f9d4a-7dcd-480e-bfed-391891020aec
+  ImporterName: LensAnimationImporter
+  PrimaryAsset: !<reference> b46f5371-4f1d-4fa1-aca1-10503f10f695
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CannotBeUnpackedTransparent
+  ExtraData:
+    AssetLibraryId: 6t1bgrM5UYwsWofOPznDsY
+  AssetDataMap:
+    AnimatedTexture: !<own> 8eec4c40-f98c-43db-967e-fbe94afa7cef
+  DependentFiles:
+    - LPD_276_U_D.png
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<SingleCompressionSettings>
+    CompressorName: None
+    CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AnimatedTextureData/8eec4c40-f98c-43db-967e-fbe94afa7cef>
+  AutoPlay: false
+  Reversed: false
+  PingPong: false
+  CurrentSequence: default
+  KeyFramesData:
+    default:
+      - time: 0.000000
+        value: 0
+      - time: 1.733333
+        value: 26

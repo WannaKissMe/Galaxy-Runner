@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    e5c15939-0d3e-481d-9e56-5508db70e7e6: 7173adbc-49e0-8c3e-436d-5b185a40ac17/6bc8f7f835ca49334e569eb5013399fb/Data/Pear.mesh
+  Assets:
+    - !<FileMesh/e5c15939-0d3e-481d-9e56-5508db70e7e6>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 108
+        Vertices: 323
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 12.149790, y: 6.316935, z: 16.799030}
+  SourceHash: 6bc8f7f835ca49334e569eb5013399fb
+  FileHash: d4e972c77e300b099d7f1aeff5a977ca
+  NativePackageItems:
+    []

@@ -1,0 +1,60 @@
+- !<AssetImportMetadata/498e8872-e0d6-48f6-a690-69628e9188a4>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 99d8b3ea-2fbe-4cff-93f4-881ce1196f69
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 99d8b3ea-2fbe-4cff-93f4-881ce1196f69
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> be832b85-d31b-40d0-bb18-93ae4f42105a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/be832b85-d31b-40d0-bb18-93ae4f42105a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: e85cdcb5-d269-4d75-be59-258ee9658949
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bonuses: false
+    character: false
+    endPoints: false
+    lives: false
+    obstacles: false
+    points: false
+    spawnPool: false
+    startPoints: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - obstacles: !<reference.ObjectPrefab[]>
+        - !<reference> 36f6944a-3b27-4f77-b442-8cb4f079e291
+        - !<reference> adfde428-e158-4618-a11f-4a008a700582
+        - !<reference> d75f000d-4014-4ec2-9ae9-d736378a8925
+      bonuses: !<reference.ObjectPrefab[]>
+        - !<reference> ed1c42e3-83db-4c83-9993-3eae11946eaa
+        - !<reference> e464f50b-e030-4f56-83d3-071d57e4fa44
+        - !<reference> 86bf3d40-da40-4187-9091-bff59aaad134
+      startPoints: !<reference.SceneObject[]>
+        []
+      endPoints: !<reference.SceneObject[]>
+        []
+      character: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      spawnPool: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      lives: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      points: !<reference.Text> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

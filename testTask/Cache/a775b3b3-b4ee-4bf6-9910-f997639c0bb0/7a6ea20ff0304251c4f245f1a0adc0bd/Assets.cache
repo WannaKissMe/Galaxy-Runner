@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    7b2c07e9-6aee-4b26-8127-e28712456e99: a775b3b3-b4ee-4bf6-9910-f997639c0bb0/7a6ea20ff0304251c4f245f1a0adc0bd/Data/Cylinder.mesh
+  Assets:
+    - !<FileMesh/7b2c07e9-6aee-4b26-8127-e28712456e99>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 160
+        Vertices: 119
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 0.999332, y: 1.000000, z: 0.999332}
+  SourceHash: 7a6ea20ff0304251c4f245f1a0adc0bd
+  FileHash: 3d837682a8d1e35e863cf9006d56baab
+  NativePackageItems:
+    []

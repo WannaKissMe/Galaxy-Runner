@@ -1,0 +1,17 @@
+- !<AssetCache>
+  AssetFiles:
+    81570fb7-d148-48a8-963c-eb468fd3f37a: de3e845c-86a8-b687-11af-a41e3ab12820/06ebc37c55179bee044800373f97931e/Data/Cushion.mesh
+  Assets:
+    - !<FileMesh/81570fb7-d148-48a8-963c-eb468fd3f37a>
+      PackagePath: ""
+      Info: !<MeshInfo>
+        Triangles: 70
+        Vertices: 192
+        Blendshapes:
+          []
+        Joints: 0
+        AabbSize: {x: 13.429394, y: 9.326922, z: 13.429399}
+  SourceHash: 06ebc37c55179bee044800373f97931e
+  FileHash: 99254ff27523850efd18f98b6c3661b6
+  NativePackageItems:
+    []
